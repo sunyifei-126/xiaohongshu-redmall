@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xiaohongshu-redmall"
+version = "0.1.0"
+description = "RedMall generative retrieval with hierarchical semantic IDs, multi-target training and constrained beam search in PyTorch"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["torch>=2.4"]
+
+[project.urls]
+Paper = "https://arxiv.org/abs/2611.08519"
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.9", "numpy>=1.26", "build>=1.2", "setuptools>=77"]
+
+[project.scripts]
+redmall = "redmall.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 96
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B"]

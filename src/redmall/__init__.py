@@ -1,0 +1,1 @@
+"""RedMall generative recommendation."""

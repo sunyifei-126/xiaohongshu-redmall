@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "Please cite the RedMall paper when using the method."
+title: "RedMall generative recommendation in PyTorch"
+type: software
+version: 0.1.0
+license: MIT
+authors:
+  - name: "RedMall PyTorch project contributors"
+preferred-citation:
+  type: article
+  title: "RedMall: Generative Recommendation for Large-Scale E-commerce"
+  journal: "arXiv"
+  year: 2026
+  doi: "10.48550/arXiv.2611.08519"
+  url: "https://arxiv.org/abs/2611.08519"
+  authors:
+    - family-names: "Zhou"
+      given-names: "Kunyang"
+    - family-names: "Jia"
+      given-names: "Xin"
+    - family-names: "Yang"
+      given-names: "Yi"
+    - family-names: "Yang"
+      given-names: "Yongjun"
+    - family-names: "Xu"
+      given-names: "Manjie"
+    - family-names: "Zhang"
+      given-names: "Honglei"
+    - family-names: "Zhu"
+      given-names: "Yan"
+    - family-names: "Zuo"
+      given-names: "Kai"
+    - family-names: "Tang"
+      given-names: "Xu"
+    - family-names: "Wang"
+      given-names: "Zheng"

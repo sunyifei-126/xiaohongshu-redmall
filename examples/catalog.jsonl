@@ -1,0 +1,13 @@
+{"item":"a","sid":[0,0,0],"gpm":1,"opm":0}
+{"item":"b","sid":[0,0,1],"gpm":2,"opm":1}
+{"item":"c","sid":[0,1,0],"gpm":3,"opm":2}
+{"item":"d","sid":[0,1,1],"gpm":4,"opm":3}
+{"item":"e","sid":[1,0,0],"gpm":5,"opm":0}
+{"item":"f","sid":[1,0,1],"gpm":6,"opm":1}
+{"item":"g","sid":[1,1,0],"gpm":7,"opm":2}
+{"item":"h","sid":[1,1,1],"gpm":8,"opm":3}
+{"item":"i","sid":[2,0,0],"gpm":9,"opm":0}
+{"item":"j","sid":[2,0,1],"gpm":10,"opm":1}
+{"item":"k","sid":[2,1,0],"gpm":11,"opm":2}
+{"item":"l","sid":[2,1,1],"gpm":12,"opm":3}
+{"item":"m","sid":[1,0,0],"gpm":13,"opm":0}
